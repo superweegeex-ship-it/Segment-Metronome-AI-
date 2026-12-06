@@ -15,6 +15,7 @@ Build both the plugin and its 32-bit Creative mixer helper:
 ```powershell
 msbuild .\AudioHelper\AudioHelper.csproj /p:Configuration=Release
 ```
+## Installation
 
 Copy `bin\Release\net48\SegmentMetronome.dll` and `AudioHelper\bin\Release\net48\SegmentMetronome.AudioHelper.exe` into LiveSplit's `Components` folder, restart LiveSplit, then add **Segment Metronome** under Layout Settings → Add Component → Control.
 
