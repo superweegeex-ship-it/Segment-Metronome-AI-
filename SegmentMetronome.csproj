@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>SegmentMetronome</AssemblyName>
+    <RootNamespace>SegmentMetronome</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="AudioHelper\**\*.cs" />
+    <Reference Include="LiveSplit.Core"><HintPath>$(LiveSplitDir)\LiveSplit.Core.dll</HintPath></Reference>
+    <Reference Include="UpdateManager"><HintPath>$(LiveSplitDir)\UpdateManager.dll</HintPath></Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+  </ItemGroup>
+</Project>
